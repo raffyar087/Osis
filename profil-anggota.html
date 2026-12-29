@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>
+      Profil Saya – OSIS
+    </title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body data-page="profil">
+    <!-- Header -->
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">
+          O
+        </span>
+        <span>
+          OSIS
+          <br>
+          <small style="font-size:9px;font-weight:400">
+            SMK Triguna Utama
+          </small>
+        </span>
+      </a>
+      <div class="top-actions">
+        <span data-user-role></span>
+        <span data-user-name></span>
+        <button class="logout-btn">
+          Keluar ↗
+        </button>
+      </div>
+    </header>
+    <div class="layout">
+      <!-- Menu samping -->
+      <aside class="sidebar">
+        <small>
+          MENU UTAMA
+        </small>
+        <nav id="side-nav"></nav>
+      </aside>
+      <!-- Konten utama -->
+      <main class="main">
+        <div id="page-content">
+          <p class="muted">
+            Memuat data...
+          </p>
+        </div>
+      </main>
+    </div>
+    <div id="modal"></div>
+    <!-- Logika aplikasi -->
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>

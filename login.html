@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>
+      Login Pengurus OSIS
+    </title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body data-page="login">
+    <!-- Konten utama -->
+    <main class="login-wrap">
+      <section class="login-card">
+        <div class="login-logo"></div>
+        <p class="eyebrow">
+          AREA PENGURUS
+        </p>
+        <h1>
+          Login OSIS
+        </h1>
+        <p class="muted">
+          Masuk menggunakan akun yang diberikan operator.
+        </p>
+        <!-- Form login -->
+        <form id="login-form">
+          <label>
+            Email
+            <input name="email" type="email" required autocomplete="username">
+          </label>
+          <label>
+            Password
+            <input name="password" type="password" required autocomplete="current-password">
+          </label>
+          <button class="btn btn-primary">
+            Masuk
+          </button>
+        </form>
+        <p class="muted" style="font-size:12px;margin-top:18px">
+          <a href="index.html">
+            ← Kembali ke halaman utama
+          </a>
+        </p>
+      </section>
+    </main>
+    <div id="toast"></div>
+    <!-- Logika aplikasi -->
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>
